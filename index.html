@@ -5,82 +5,195 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Playtime</title>
-    <!--External CSS -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Anybody:wght@700;900&family=Inter:wght@300;400;500;600;700&display=swap"rel="stylesheet">
     <link rel="stylesheet" href="main.css">
-
 </head>
 
 <body>
     <div class="header">
         <div class="header-container">
-
             <a href="/" class="logo">
-                <img src="./logo.png" />
+                <img src="./logo.png" alt="Playtime" />
             </a>
 
-
             <ul class="menu">
-                <li>
-                    <a> Lineup
-                    </a>
-                </li>
-                <li>
-                    <a>
-                        Schedule
-                    </a>
-                </li>
-                <li>
-                    <a>
-                        Tickets
-                    </a>
-                </li>
+                <li><a href="#headliners">Lineup</a></li>
+                <li><a href="#schedule">Schedule</a></li>
+                <li><a href="#tickets">Tickets</a></li>
             </ul>
 
-            <button class="action">
-                Get tickets
-            </button>
+            <button class="action">Get Tickets</button>
         </div>
-
     </div>
 
     <div class="container">
-
         <div class="hero">
             <div class="hero-text">
                 <h1 class="hero-title">PLAYTIME FESTIVAL</h1>
+
                 <div class="hero-meta">
-                    <div class="hero-date">JULY 15-17, 2024</div>
-                    <div class="hero-location">NEON CITY PARK</div>
+                    <div class="hero-date"><i data-lucide="calendar-days" width="14" height="14"></i> JULY 15-17, 2024</div>
+                    <div class="hero-dot"></div>
+                    <div class="hero-location"><i data-lucide="map-pin" width="14" height="14"></i> NEON CITY PARK</div>
                 </div>
 
                 <div class="hero-desc">
-                    The ultimate summer music experience for the next 
-                    generation. Three days of non-stop beats, vibrant 
-                    lights, and unforgettable memories.>
+                    The ultimate summer music experience for the next
+                    generation. Three days of non-stop beats, vibrant
+                    lights, and unforgettable memories.
                 </div>
-                <button class="hero-action">JOin the Beat</button>
+
+                <button class="hero-action">Join the Beat <i data-lucide="arrow-right" width="20" height="20"></i></button>
             </div>
+
             <div class="hero-image">
-                <img src="music.jpeg">
+                <img src="music.jpeg" alt="Playtime stage" />
                 <div class="hero-badge">LIVE MUSIC</div>
             </div>
         </div>
 
-        <div class="header-liners">
-
-
-        </div>/.header-liners
-    </div>/.container
-
-    <div style="height:2000px"> </div>
-
-
         
-    
-    
+        <div class="headliners" id="headliners">
+            <h2 class="headliners-title">MEET THE HEADLINERS</h2>
+            <div class="headliners-subtitle">
+                The biggest acts lighting up the main stage this summer.
+            </div>
+
+            <div class="headliners-items">
+                <div class="hliner">
+                    <img class="hliner-image" src="music.jpeg" alt="Nova Sky" />
+                    <div class="hliner-bg"></div>
+                    <div class="hliner-text">
+                        <span class="hliner-label">Pop / Synth</span>
+                        <div class="hliner-name">Nova Sky</div>
+                        <a class="hliner-link" href="#">VIEW BIO <i data-lucide="chevron-right" width="12" height="12"></i></a>
+                    </div>
+                </div>
+
+                <div class="hliner">
+                    <img class="hliner-image" src="music.jpeg" alt="DJ Pulse" />
+                    <div class="hliner-bg"></div>
+                    <div class="hliner-text">
+                        <span class="hliner-label hliner-label-blue">EDM / House</span>
+                        <div class="hliner-name">DJ Pulse</div>
+                        <a class="hliner-link" href="#">VIEW BIO <i data-lucide="chevron-right" width="12" height="12"></i></a>
+                    </div>
+                </div>
+
+                <div class="hliner">
+                    <img class="hliner-image" src="music.jpeg" alt="The Echoes" />
+                    <div class="hliner-bg"></div>
+                    <div class="hliner-text">
+                        <span class="hliner-label hliner-label-pink">Indie Rock</span>
+                        <div class="hliner-name">The Echoes</div>
+                        <a class="hliner-link" href="#">VIEW BIO <i data-lucide="chevron-right" width="12" height="12"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
 
 
+        <div class="info" id="tickets">
+            <div class="info-item">
+                <div class="info-icon"><i data-lucide="calendar" width="22" height="22"></i></div>
+                <div>
+                    <div class="info-label">DATE</div>
+                    <div class="info-value">July 15-17</div>
+                </div>
+            </div>
+            <div class="info-item">
+                <div class="info-icon info-icon-purple"><i data-lucide="map" width="22" height="22"></i></div>
+                <div>
+                    <div class="info-label">LOCATION</div>
+                    <div class="info-value">Neon City</div>
+                </div>
+            </div>
+            <div class="info-item">
+                <div class="info-icon info-icon-pink"><i data-lucide="ticket" width="22" height="22"></i></div>
+                <div>
+                    <div class="info-label">PRICE</div>
+                    <div class="info-value">$99 (3-Day Pass)</div>
+                </div>
+            </div>
+        </div>
 
+        <div class="schedule" id="schedule">
+            <div class="schedule-header">
+                <h2 class="schedule-title">FESTIVAL SCHEDULE</h2>
+                <div class="schedule-days">
+                    <button class="day day-active">Day 1</button>
+                    <button class="day">Day 2</button>
+                    <button class="day">Day 3</button>
+                </div>
+            </div>
+
+            <div class="show">
+                <div class="show-time">2:00 PM</div>
+                <div class="show-info">
+                    <div class="show-name">Nova Sky</div>
+                    <div class="show-place"><i data-lucide="map-pin" width="14" height="14"></i> Main Stage</div>
+                </div>
+                <div class="show-tag">Main Stage</div>
+            </div>
+
+            <div class="show">
+                <div class="show-time show-time-pink">5:00 PM</div>
+                <div class="show-info">
+                    <div class="show-name">The Echoes</div>
+                    <div class="show-place"><i data-lucide="map-pin" width="14" height="14"></i> Groove Arena</div>
+                </div>
+                <div class="show-tag">Main Stage</div>
+            </div>
+
+            <div class="show">
+                <div class="show-time show-time-blue">9:00 PM</div>
+                <div class="show-info">
+                    <div class="show-name">DJ Pulse</div>
+                    <div class="show-place"><i data-lucide="map-pin" width="14" height="14"></i> Neon Dome</div>
+                </div>
+                <div class="show-tag">Main Stage</div>
+            </div>
+        </div>
+
+        <div class="support">
+            <div class="support-column">
+                <h2 class="support-title">OUR SPONSORS</h2>
+                <div class="support-box sponsors">
+                    <div class="sponsor"><i data-lucide="speaker" width="28" height="28"></i> SOUNDWAVE AUDIO</div>
+                    <div class="sponsor"><i data-lucide="sun" width="28" height="28"></i> ECLIPSE STAGE</div>
+                    <div class="sponsor"><i data-lucide="waypoints" width="28" height="28"></i> QUANTUM CONNECTIVITY</div>
+                    <div class="sponsor"><i data-lucide="landmark" width="28" height="28"></i> HARMONY FINANCIAL</div>
+                </div>
+            </div>
+
+            <div class="support-column">
+                <h2 class="support-title support-title-blue">STRATEGIC PARTNERS</h2>
+                <div class="support-box partners">
+                    <div class="partner"><i data-lucide="podcast" width="28" height="28"></i> SONIC SYNC MEDIA</div>
+                    <div class="partner"><i data-lucide="audio-lines" width="28" height="28"></i> NEXUS AUDIO TECH</div>
+                    <div class="partner"><i data-lucide="loader" width="28" height="28"></i> STREAMFLOW LIVE</div>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+
+    <div class="footer">
+        <img src="./logo.png" alt="Playtime" />
+        <div class="footer-text">2024 NEON BEAT FESTIVAL. ALL RIGHTS RESERVED.</div>
+        <div class="footer-links">
+            <a href="#">Privacy</a>
+            <a href="#">Terms</a>
+            <a href="#">Safety</a>
+        </div>
+    </div>
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <script>
+        lucide.createIcons();
+    </script>
 </body>
 
 </html>
